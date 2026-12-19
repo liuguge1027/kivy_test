@@ -1,13 +1,19 @@
 name: Build iOS IPA
 
-# 手动触发：GitHub 仓库页面 -> Actions -> Build iOS IPA -> Run workflow
+# 两种触发方式：
+# 1. 向 main 分支推送代码时自动运行
+# 2. 手动触发：GitHub 仓库页面 -> Actions -> Build iOS IPA -> Run workflow
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
   build:
-    # GitHub 提供的免费 macOS 服务器（公开仓库免费）
-    runs-on: macos-latest
+    # 固定使用 macOS 15（Xcode 16），与 kivy-ios 2025.5 的发布时期一致
+    # 公开仓库可免费使用 GitHub 提供的 macOS 服务器
+    runs-on: macos-15
     # 首次编译 Kivy 的 iOS 库耗时很长，上限设为 5.5 小时
     timeout-minutes: 330
 
@@ -21,7 +27,9 @@ jobs:
           brew link libtool
           python3 -m venv venv
           . venv/bin/activate
-          pip install kivy-ios
+          # kivy-ios 启动时会强制检查 cython，但它自己的依赖列表里没有，必须单独安装
+          pip install cython kivy-ios
+          cython --version
 
       - name: Build Python and Kivy for iOS
         run: |
@@ -32,13 +40,16 @@ jobs:
         run: |
           . venv/bin/activate
           toolchain create Clock "$GITHUB_WORKSPACE"
+          ls clock-ios
           xcodebuild -project clock-ios/clock.xcodeproj -list
 
       - name: Build unsigned IPA
+        # 工程模板里没有共享 scheme，所以用 -target 指定目标
+        # 签名交给 Windows 上的 Sideloadly 完成，这里不做签名
         run: |
           xcodebuild \
             -project clock-ios/clock.xcodeproj \
-            -scheme clock \
+            -target clock \
             -configuration Release \
             -sdk iphoneos \
             -archivePath "$GITHUB_WORKSPACE/clock.xcarchive" \
