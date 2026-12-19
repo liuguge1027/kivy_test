@@ -1,0 +1,60 @@
+name: Build iOS IPA
+
+# 手动触发：GitHub 仓库页面 -> Actions -> Build iOS IPA -> Run workflow
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    # GitHub 提供的免费 macOS 服务器（公开仓库免费）
+    runs-on: macos-latest
+    # 首次编译 Kivy 的 iOS 库耗时很长，上限设为 5.5 小时
+    timeout-minutes: 330
+
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          brew install autoconf automake libtool pkg-config
+          brew link libtool
+          python3 -m venv venv
+          . venv/bin/activate
+          pip install kivy-ios
+
+      - name: Build Python and Kivy for iOS
+        run: |
+          . venv/bin/activate
+          toolchain build python3 kivy
+
+      - name: Create Xcode project
+        run: |
+          . venv/bin/activate
+          toolchain create Clock "$GITHUB_WORKSPACE"
+          xcodebuild -project clock-ios/clock.xcodeproj -list
+
+      - name: Build unsigned IPA
+        run: |
+          xcodebuild \
+            -project clock-ios/clock.xcodeproj \
+            -scheme clock \
+            -configuration Release \
+            -sdk iphoneos \
+            -archivePath "$GITHUB_WORKSPACE/clock.xcarchive" \
+            archive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+          APP_PATH=$(find "$GITHUB_WORKSPACE/clock.xcarchive/Products/Applications" -maxdepth 1 -name "*.app" | head -n 1)
+          echo "App bundle: $APP_PATH"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qr clock.ipa Payload
+          ls -lh clock.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: clock-ipa
+          path: clock.ipa
+          retention-days: 14
