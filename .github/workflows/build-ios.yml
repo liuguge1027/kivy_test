@@ -52,7 +52,8 @@ jobs:
       - name: Create Xcode project
         run: |
           . venv/bin/activate
-          toolchain create Clock "$GITHUB_WORKSPACE"
+          # 只能用只包含应用代码的干净目录：打包工具会把该目录下的所有文件都塞进 App
+          toolchain create Clock "$GITHUB_WORKSPACE/app"
           ls -la clock-ios
           xcodebuild -project clock-ios/clock.xcodeproj -list 2>&1 | tee xcode-list.log
 
