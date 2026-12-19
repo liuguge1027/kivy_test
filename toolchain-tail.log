@@ -204,8 +204,8 @@
 [DEBUG   ] writing manifest file 'Kivy.egg-info/SOURCES.txt'
 [DEBUG   ] Copying Kivy.egg-info to /Users/runner/work/kivy_test/kivy_test/dist/root/python3/lib/python3.11/site-packages/Kivy-2.3.1-py3.11.egg-info
 [DEBUG   ] running install_scripts
-[DEBUG   ] New State: kivy.install at 2026-12-19 03:30:20.309598
-[DEBUG   ] New State: kivy.build_all at 2026-12-19 03:30:20.310227
+[DEBUG   ] New State: kivy.install at 2026-12-19 03:58:21.166691
+[DEBUG   ] New State: kivy.build_all at 2026-12-19 03:58:21.167299
 Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/tools/build_linux_dependencies.sh, removing
 Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/tools/build_macos_dependencies.sh, removing
 Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/.ci/windows-server-upload.sh, removing
