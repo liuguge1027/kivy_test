@@ -1,0 +1,300 @@
+[DEBUG   ] copying examples/canvas/scale.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/canvas
+[DEBUG   ] copying examples/canvas/kiwi.jpg -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/canvas
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container
+[DEBUG   ] copying examples/container/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container/kv
+[DEBUG   ] copying examples/container/kv/3.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container/kv
+[DEBUG   ] copying examples/container/kv/2.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container/kv
+[DEBUG   ] copying examples/container/kv/1.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container/kv
+[DEBUG   ] copying examples/container/kv/root.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/container/kv
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12927_sweet_trip_mm_sweep_z.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12922_sweet_trip_mm_kwik_mod_07.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12919_sweet_trip_mm_kwik_mod_04.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12908_sweet_trip_mm_clap_hi.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12915_sweet_trip_mm_kick_mid.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12913_sweet_trip_mm_kick_hi.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12910_sweet_trip_mm_clap_mid.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12916_sweet_trip_mm_kwik_mod_01.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12909_sweet_trip_mm_clap_lo.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12925_sweet_trip_mm_sweep_x.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12918_sweet_trip_mm_kwik_mod_03.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12917_sweet_trip_mm_kwik_mod_02.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12920_sweet_trip_mm_kwik_mod_05.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12914_sweet_trip_mm_kick_lo.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/pitch.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12911_sweet_trip_mm_hat_cl.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12926_sweet_trip_mm_sweep_y.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12921_sweet_trip_mm_kwik_mod_06.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/12923_sweet_trip_mm_metal_clave.wav -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] copying examples/audio/audio.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/audio
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/gestures
+[DEBUG   ] copying examples/gestures/gesture_board.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/gestures
+[DEBUG   ] copying examples/gestures/my_gestures.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/gestures
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/takepicture
+[DEBUG   ] copying examples/android/takepicture/android.txt -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/takepicture
+[DEBUG   ] copying examples/android/takepicture/shadow32.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/takepicture
+[DEBUG   ] copying examples/android/takepicture/takepicture.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/takepicture
+[DEBUG   ] copying examples/android/takepicture/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/takepicture
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] copying examples/android/compass/android.txt -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] copying examples/android/compass/rose.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] copying examples/android/compass/needle.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] copying examples/android/compass/compass.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] copying examples/android/compass/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/android/compass
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/3Drendering
+[DEBUG   ] copying examples/3Drendering/simple.glsl -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/3Drendering
+[DEBUG   ] copying examples/3Drendering/objloader.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/3Drendering
+[DEBUG   ] copying examples/3Drendering/monkey.obj -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/3Drendering
+[DEBUG   ] copying examples/3Drendering/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/3Drendering
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong
+[DEBUG   ] copying examples/tutorials/pong/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong
+[DEBUG   ] copying examples/tutorials/pong/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step4
+[DEBUG   ] copying examples/tutorials/pong/steps/step4/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step4
+[DEBUG   ] copying examples/tutorials/pong/steps/step4/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step4
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step3
+[DEBUG   ] copying examples/tutorials/pong/steps/step3/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step3
+[DEBUG   ] copying examples/tutorials/pong/steps/step3/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step3
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step2
+[DEBUG   ] copying examples/tutorials/pong/steps/step2/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step2
+[DEBUG   ] copying examples/tutorials/pong/steps/step2/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step2
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step5
+[DEBUG   ] copying examples/tutorials/pong/steps/step5/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step5
+[DEBUG   ] copying examples/tutorials/pong/steps/step5/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step5
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step1
+[DEBUG   ] copying examples/tutorials/pong/steps/step1/pong.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step1
+[DEBUG   ] copying examples/tutorials/pong/steps/step1/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/pong/steps/step1
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes/final
+[DEBUG   ] copying examples/tutorials/notes/final/note.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes/final
+[DEBUG   ] copying examples/tutorials/notes/final/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes/final
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes/final/data
+[DEBUG   ] copying examples/tutorials/notes/final/data/icon.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/tutorials/notes/final/data
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/rotated.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/plasma.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/rotated.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/plasma.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/shadertree.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/shadertree.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] copying examples/shader/tex3.jpg -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/shader
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/text
+[DEBUG   ] copying examples/text/pango_demo.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/text
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/app_with_kv_in_template1.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/app_suite.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/test.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/app_with_build.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/app_with_config.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/testkvfile.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] copying examples/application/app_with_kv.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application/app_suite_data
+[DEBUG   ] copying examples/application/app_suite_data/testkvdir.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application/app_suite_data
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application/template1
+[DEBUG   ] copying examples/application/template1/test.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/application/template1
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/kinect
+[DEBUG   ] copying examples/kinect/kinectviewer.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/kinect
+[DEBUG   ] copying examples/kinect/README.txt -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/kinect
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/frameworks
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/frameworks/twisted
+[DEBUG   ] copying examples/frameworks/twisted/twistd_app.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/frameworks/twisted
+[DEBUG   ] copying examples/frameworks/twisted/echo_client_app.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/frameworks/twisted
+[DEBUG   ] copying examples/frameworks/twisted/echo_server_app.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/frameworks/twisted
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/RST_Editor
+[DEBUG   ] copying examples/RST_Editor/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/RST_Editor
+[DEBUG   ] copying examples/RST_Editor/editor.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/RST_Editor
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/screenmanager.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/pagelayout.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/lang_dynamic_classes.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/cityCC0.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/carousel_buttons.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/colorusage.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/effectwidget.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/colorpicker.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/keyboardlistener.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/actionbar.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/fbowidget.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/codeinputtest.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/cityCC0.mpg -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/label_mipmap.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/videoplayer.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/asyncimage.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/effectwidget2.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/bubble_test.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/splitter.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/unicode_textinput.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/shorten_text.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/textinput.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/image_mipmap.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/tabbed_panel_showcase.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/customcollide.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/camera.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/scatter.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/scrollview.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/scatter.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/effectwidget3_advanced.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/focus_behavior.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/label_with_markup.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/boxlayout_poshint.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/scrollview.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/popup_with_kv.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/settings.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/rstexample.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/spinner.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/textalign.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/codeinput.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/label_text_size.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/accordion_1.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/textalign.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/compound_selection.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/tabbedpanel.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] copying examples/widgets/label_sizing.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images
+[DEBUG   ] copying examples/widgets/sequenced_images/android.txt -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images
+[DEBUG   ] copying examples/widgets/sequenced_images/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images
+[DEBUG   ] copying examples/widgets/sequenced_images/main.kv -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/uix
+[DEBUG   ] copying examples/widgets/sequenced_images/uix/custom_button.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/uix
+[DEBUG   ] copying examples/widgets/sequenced_images/uix/__init__.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/uix
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/info.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/button_white_animated.zip -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/simple_cv_joint_animated.gif -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/bird.zip -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/cube.zip -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/button_white.png -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] copying examples/widgets/sequenced_images/data/images/info.zip -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/sequenced_images/data/images
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/rv_animate_items.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/key_viewclass.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/basic_data.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/infinite_scrolling.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/messenger.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] copying examples/widgets/recycleview/pull_to_refresh.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/widgets/recycleview
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/keyboard
+[DEBUG   ] copying examples/keyboard/android.txt -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/keyboard
+[DEBUG   ] copying examples/keyboard/main.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/keyboard
+[DEBUG   ] copying examples/keyboard/numeric.json -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/keyboard
+[DEBUG   ] creating /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/cover
+[DEBUG   ] copying examples/cover/cover_image.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/cover
+[DEBUG   ] copying examples/cover/cover_video.py -> /Users/runner/work/kivy_test/kivy_test/dist/root/python3/share/kivy-examples/cover
+[DEBUG   ] running install_egg_info
+[DEBUG   ] running egg_info
+[DEBUG   ] creating Kivy.egg-info
+[DEBUG   ] writing Kivy.egg-info/PKG-INFO
+[DEBUG   ] writing dependency_links to Kivy.egg-info/dependency_links.txt
+[DEBUG   ] writing requirements to Kivy.egg-info/requires.txt
+[DEBUG   ] writing top-level names to Kivy.egg-info/top_level.txt
+[DEBUG   ] writing manifest file 'Kivy.egg-info/SOURCES.txt'
+[DEBUG   ] reading manifest file 'Kivy.egg-info/SOURCES.txt'
+[DEBUG   ] reading manifest template 'MANIFEST.in'
+[DEBUG   ]  warning: no files found matching '*.txt' under directory 'kivy/tools'
+[DEBUG   ]  warning: no files found matching '*.bat' under directory 'kivy/tools'
+[DEBUG   ]  warning: no files found matching '*.sh' under directory 'kivy/tools'
+[DEBUG   ]  warning: no files found matching '*.pyd' under directory 'kivy'
+[DEBUG   ] adding license file 'LICENSE'
+[DEBUG   ] adding license file 'AUTHORS'
+[DEBUG   ] writing manifest file 'Kivy.egg-info/SOURCES.txt'
+[DEBUG   ] Copying Kivy.egg-info to /Users/runner/work/kivy_test/kivy_test/dist/root/python3/lib/python3.11/site-packages/Kivy-2.3.1-py3.11.egg-info
+[DEBUG   ] running install_scripts
+[DEBUG   ] New State: kivy.install at 2026-12-19 03:30:20.309598
+[DEBUG   ] New State: kivy.build_all at 2026-12-19 03:30:20.310227
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/tools/build_linux_dependencies.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/tools/build_macos_dependencies.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/.ci/windows-server-upload.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/.ci/ubuntu_ci.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/.ci/osx_ci.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/kivy/tools/image-testsuite/imagemagick-testsuite.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/properties.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_clock.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_event.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_metrics.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/weakproxy.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/camera/camera_avfoundation.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/image/_img_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/image/img_imageio.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/audio/audio_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/window/_window_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/window/window_info.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/text/text_layout.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/text/_text_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/clipboard/_clipboard_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/buffer.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vertex.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/scissor_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/context_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/gl_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/opengl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/fbo.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/shader.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/opengl_utils.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vertex_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/context.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/stencil_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/boxshadow.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/compiler.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/svg.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vbo.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/texture.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/tesselator.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/transformation.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_glew.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_gl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_mock.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphoneos-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_debug.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/tools/build_linux_dependencies.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/tools/build_macos_dependencies.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/.ci/windows-server-upload.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/.ci/ubuntu_ci.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/.ci/osx_ci.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/kivy/tools/image-testsuite/imagemagick-testsuite.sh, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/properties.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_clock.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_event.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/_metrics.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/weakproxy.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/camera/camera_avfoundation.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/image/_img_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/image/img_imageio.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/audio/audio_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/window/_window_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/window/window_info.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/text/text_layout.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/text/_text_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/core/clipboard/_clipboard_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/buffer.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vertex.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/scissor_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/context_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/gl_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/opengl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/fbo.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/shader.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/opengl_utils.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vertex_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/context.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/stencil_instructions.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/boxshadow.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/compiler.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/svg.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/vbo.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/texture.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/tesselator.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/transformation.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_glew.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_gl.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_sdl2.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_mock.cpython-311-darwin.so.o, removing
+Found junk /Users/runner/work/kivy_test/kivy_test/build/kivy/iphonesimulator-arm64/kivy-2.3.1/build/lib.macosx-15.8-arm64-cpython-311/kivy/graphics/cgl_backend/cgl_debug.cpython-311-darwin.so.o, removing
